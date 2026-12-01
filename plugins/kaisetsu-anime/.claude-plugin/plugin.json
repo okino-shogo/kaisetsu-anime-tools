@@ -1,0 +1,7 @@
+{
+  "name": "kaisetsu-anime",
+  "version": "0.1.0",
+  "description": "教材・資料・Webページから、テロップ付きの解説アニメーション（ブラウザで再生するHTML）を作る",
+  "author": { "name": "沖野" },
+  "keywords": ["animation", "education", "curriculum"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kaisetsu-anime-tools",
+  "description": "教材から解説アニメーションを作るためのプラグイン",
+  "owner": { "name": "沖野" },
+  "plugins": [
+    {
+      "name": "kaisetsu-anime",
+      "source": "./plugins/kaisetsu-anime",
+      "description": "教材・資料・Webページから、テロップ付きの解説アニメーション（ブラウザで再生するHTML）を作る",
+      "category": "productivity"
+    }
+  ]
+}
