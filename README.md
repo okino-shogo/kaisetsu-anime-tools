@@ -11,7 +11,7 @@
 Claude Code なら次の2行です。
 
 ```
-/plugin marketplace add <このリポジトリの owner/repo>
+/plugin marketplace add okino-shogo/kaisetsu-anime-tools
 /plugin install kaisetsu-anime@kaisetsu-anime-tools
 ```
 
